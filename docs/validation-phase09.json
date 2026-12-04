@@ -1,0 +1,38 @@
+{
+  "date_locale": "2026-12-05",
+  "scope": "Environnement virtuel neuf, copie du projet sur la même machine ; restitution des registres, aucun entraînement",
+  "python": "3.15.2",
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "installation": "requirements.txt, cache pip autorisé",
+  "checks": {
+    "pip_check": true,
+    "executed_cells": 8,
+    "identical_notebook_outputs": true,
+    "phase08_negative_cases": 14,
+    "notebook_negative_cases": 2,
+    "embedded_figures": 4,
+    "html_links": true,
+    "final_artifacts_unchanged": true
+  },
+  "final_sha256": {
+    "data/modelisation/final/final_manifest.json": "83ec76384590b018407ff94edde5aa0c35ccfeae6c0effa34f7c7d724e946e61",
+    "data/modelisation/final/final_model.joblib": "55aa969b4a6593d5b95a54d131347ad9850aaed1fda4ab1a9f1b983d8743bef0",
+    "data/modelisation/final/test_predictions.json": "51cf8c8a8fec717633f88df8d318df32e4318b6989e06d15393e8901471eff21",
+    "data/modelisation/final/test_results.json": "70d8582377e6b28592f61b63bfe4a88687194edbd242ecf2961421e4c541f11c"
+  },
+  "oral": {
+    "duration_minutes_reported_by_user": 20,
+    "reported_on": "2026-12-05",
+    "session_date": null,
+    "participants": null,
+    "difficulties": null,
+    "observed_by_agent": false
+  },
+  "limits": [
+    "Même machine, pas un autre système",
+    "Entrées locales copiées, clone public seul insuffisant",
+    "Calculs historiques et 660 permutations non reproduits",
+    "Export HTML préexistant contrôlé, régénération nbconvert hors requirements.txt"
+  ]
+}
