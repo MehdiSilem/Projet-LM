@@ -1,10 +1,6 @@
 # HumanForYou · Document éthique de restitution
 
-**Actualisation du 5 décembre 2026 :** le porteur du projet a explicitement adopté les sept arbitrages par la réponse « je les retiens ». Voir le [compte rendu](compte-rendu-ethique.md). Cette décision personnelle est confirmée ; une délibération collective n'est pas établie. Les mentions antérieures de propositions en attente décrivent l'état avant cette adoption.
-
-Version du 2026-12-05 — phase 9, tâche 3.
-
-**Statut : contenu consolidé et arbitrages proposés ; exigence de restitution des échanges réels encore incomplète.** À la demande du porteur du projet (« propose toi, tout »), les arguments et décisions ci-dessous sont proposés pour discussion. Ils ne constituent ni un compte rendu de réunion ni des décisions collectives déjà approuvées. Participants et dates de délibération ne sont pas inventés.
+**Mise à jour du 6 décembre 2026.** Le porteur du projet a adopté sept arbitrages à titre individuel le 5 décembre. Le 6 décembre, il a signalé qu’une discussion d’équipe venait d’avoir lieu. Le compte rendu rassemble trois réponses proposées sur les pointages, l’accès aux scores et les conséquences des erreurs. Le détail des interventions et la position collective sur ces formulations restent à confirmer. [Compte rendu et réponses proposées](compte-rendu-ethique.md#réponses-proposées-après-léchange-du-6-décembre)
 
 ## 1. Finalité, périmètre et personnes concernées
 

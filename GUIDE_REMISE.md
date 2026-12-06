@@ -2,12 +2,12 @@
 
 **Actualisation du 5 décembre 2026 :** le porteur du projet a explicitement adopté les sept arbitrages par la réponse « je les retiens ». Voir le [compte rendu](docs/compte-rendu-ethique.md). Cette décision personnelle est confirmée ; une délibération collective n'est pas établie. Les mentions antérieures de propositions en attente décrivent l'état avant cette adoption.
 
-Assemblage du 5 décembre 2026. **Dossier préparé avec réserves, non envoyé.** Le porteur du projet prend en charge la date, le destinataire et le canal de remise. L'exigence de transmettre le notebook la veille reste à respecter selon les modalités CESI.
+Actualisation des supports le 6 décembre 2026. **Dossier préparé avec réserves, non envoyé.** Le porteur du projet prend en charge la date, le destinataire et le canal de remise. L'exigence de transmettre le notebook la veille reste à respecter selon les modalités CESI.
 
 ## Lire le dossier
 
 1. Ouvrir [notebooks/09_restitution.ipynb](notebooks/09_restitution.ipynb), notebook principal avec sorties agrégées enregistrées. Pour une lecture sans Python, ouvrir [sa copie HTML](notebooks/09_restitution-secours.html).
-2. Consulter le [document éthique](docs/ethique-remise.md) et son [registre](docs/registre-ethique.md). Les arguments sont proposés ; les échanges réels d'équipe restent à consigner. Ce point empêche de déclarer l'exigence éthique intégralement satisfaite.
+2. Consulter le [document éthique](docs/ethique-remise.md) et son [registre](docs/registre-ethique.md). Une discussion d’équipe a été signalée le 6 décembre. Trois réponses proposées sont rédigées ; les participants, leurs interventions et l’adoption collective restent à préciser.
 3. Lire la [bibliographie annotée](docs/bibliographie-annotee.md) et les [conditions de partage](docs/conditions-partage.md).
 4. Utiliser le [déroulé oral](docs/soutenance.md) et les [questions-réponses](docs/questions-jury.md). La durée de 20 minutes a été déclarée par le porteur du projet, pas chronométrée par l'agent.
 5. Consulter la [checklist finale](docs/revue-phase-09.md) et la [preuve de vérification](docs/verification-restitution.md).
@@ -37,7 +37,7 @@ Ce contrôle prouve la concordance avec le manifeste livré, pas une signature d
 ## Réserves à conserver dans la présentation
 
 - Chronologie historique du gel avant test non démontrée par une preuve autonome.
-- Échanges éthiques réels encore manquants ; propositions non assimilées à un compte rendu.
+- Discussion d’équipe signalée ; participants, interventions et adoption collective des trois réponses encore à préciser.
 - Données synthétiques, pilotes non réalisés, absence de bénéfice de fidélisation mesuré.
 - Absence de mesure énergétique complète ; installation isolée vérifiée sur la même machine seulement.
 - Publication Git et envoi au jury non effectués par cet assemblage. Aucune validation collective des réserves n'est présumée.

@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Machine%20Learning-Classification-7B61FF?style=for-the-badge" alt="Machine Learning">
   <img src="https://img.shields.io/badge/Domain-RH%20Analytics-0F766E?style=for-the-badge" alt="RH Analytics">
-  <img src="https://img.shields.io/badge/Status-In%20progress-F59E0B?style=for-the-badge" alt="Status">
+  <img src="https://img.shields.io/badge/Status-Prepared%20with%20reservations-F59E0B?style=for-the-badge" alt="Status">
 </p>
 
 <p>
@@ -83,45 +83,23 @@ flowchart LR
     G --> H[Interprétation et recommandations RH]
 ~~~
 
-### Pipeline prévu
+### Démarche réalisée
 
-1. Importer les fichiers et documenter leur structure.
-2. Vérifier les identifiants, les doublons, les valeurs manquantes et les distributions.
-3. Étudier la répartition de la cible <code>Attrition</code>.
-4. Analyser les relations entre l’attrition et les variables explicatives.
-5. Encoder les variables catégorielles et préparer les variables numériques.
-6. Séparer les données d’entraînement et de test en conservant la proportion des classes.
-7. Tester plusieurs approches, notamment la régression logistique, les arbres et les ensembles d’arbres.
-8. Comparer les modèles avec la matrice de confusion, la précision, le rappel, le score F1 et l’AUC-ROC.
-9. Interpréter les variables importantes et relier les résultats aux décisions RH.
-10. Documenter les limites et les conditions d’utilisation du modèle.
+Les quatre sources CESI ont été auditées puis rapprochées par `EmployeeID`. Les profils répétés ont été regroupés pour séparer développement et test. Sur cinq plis du développement, une référence constante, des régressions logistiques et des forêts aléatoires ont été comparées avec et sans horaires. La forêt sans horaires a été retenue. Le seuil a été choisi sur les prédictions du développement, puis le modèle a été évalué sur le test réservé.
 
-Le **rappel de la classe <code>Attrition = Yes</code>** sera suivi avec attention. Un modèle qui détecte correctement les employés à risque peut être utile pour déclencher un accompagnement préventif, mais ses prédictions doivent rester une aide à l’analyse.
+Sur 882 salariés du test, le modèle produit 123 alertes, détecte 57 des 141 départs, en manque 84 et génère 66 fausses alertes. Quatre actions RH sont proposées, avec un pilote détaillé sur la prévisibilité des déplacements. Les résultats proviennent de données synthétiques.
 
-## Installation
+## Lecture et environnement
 
-~~~bash
-git clone https://github.com/MehdiSilem/Projet-LM.git
-cd Projet-LM
-~~~
-
-Placez ensuite les fichiers de données dans le répertoire prévu par les notebooks ou les scripts d’analyse.
-
-> Les dépendances, les notebooks et les commandes d’exécution seront documentés au fur et à mesure de l’avancement du projet.
+Le [guide de remise](GUIDE_REMISE.md) indique l'ordre de lecture et les conditions de réexécution. Le [notebook de restitution](notebooks/09_restitution.ipynb) contient les résultats agrégés enregistrés ; [sa version HTML](notebooks/09_restitution-secours.html) permet une lecture sans noyau Python. Les dépendances directes sont dans [requirements.txt](requirements.txt). Une réexécution des calculs exige les sources et registres locaux du dossier `data/`, exclu du dépôt.
 
 ## Structure du dépôt
 
-~~~text
-Projet-LM/
-├── README.md
-├── data/           # Données locales, non versionnées
-├── notebooks/      # Analyses exploratoires et modèles
-├── src/            # Fonctions réutilisables
-├── reports/        # Graphiques et résultats
-└── requirements.txt
-~~~
-
-Cette structure décrit l’organisation cible du projet. Les dossiers seront ajoutés avec les livrables correspondants.
+- `data/` — sources et registres locaux exclus du dépôt
+- `notebooks/` — analyses des phases et restitution finale
+- `scripts/` — préparation, modélisation et contrôles
+- `docs/` — rapports, figures, éthique, bibliographie et oral
+- `livraison/` — archive de remise locale exclue du dépôt
 
 ## Éthique et limites
 
@@ -131,18 +109,9 @@ Les prédictions ne doivent pas servir à sanctionner ou écarter automatiquemen
 
 Les données historiques ne garantissent pas que les mêmes relations resteront valables dans le temps. Les résultats devront donc être interprétés avec leurs limites statistiques et métier.
 
-## Livrables attendus
+## Livrables préparés
 
-- Analyse exploratoire des données.
-- Jeu de données préparé et documenté.
-- Comparaison de modèles de classification.
-- Évaluation et interprétation du modèle retenu.
-- Recommandations de fidélisation fondées sur les résultats.
-- Présentation claire des choix, limites, enjeux éthiques et perspectives.
-
-## Statut
-
-**En cours de développement.** Le dépôt contient actuellement la documentation du projet. Les analyses, modèles et résultats seront ajoutés progressivement.
+Le dossier comprend le notebook de restitution, le document éthique, une bibliographie annotée et un déroulé oral de 20 minutes. Le [protocole de pilotes](docs/pilotes-rh.md) décrit comment évaluer les propositions RH. L'archive locale est préparée avec les réserves indiquées dans le [guide](GUIDE_REMISE.md). L'envoi au jury relève des modalités communiquées par le CESI.
 
 ## Cadre pédagogique
 

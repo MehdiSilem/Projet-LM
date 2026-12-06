@@ -51,3 +51,25 @@ Le suivi de rédaction est préparé pour le porteur du projet ; aucune responsa
 Les options, arguments, risques et propositions sont documentés. La trace disponible est celle d'un travail de préparation assisté par IA. Elle ne démontre pas une délibération collective humaine et ne remplace pas automatiquement l'exigence CESI d'échanges réels d'équipe.
 
 La position du porteur est désormais confirmée et consignée. Cette adoption datée ne constitue pas une autorisation antérieure aux expériences et ne comble pas la réserve historique du gel. L'exigence spécifique d'une délibération d'équipe ne peut pas être déclarée satisfaite sans éléments établissant la participation humaine collective.
+
+## 6. Discussion d’équipe à documenter
+
+Le 6 décembre 2026, le porteur du projet a indiqué que l’équipe venait d’en discuter. Il a demandé une proposition de rédaction. Les participants et le détail des interventions restent à préciser.
+
+| Question à trancher | Élément à examiner | Contrôle proposé à la discussion |
+|---|---|---|
+| Le gain obtenu justifie-t-il d’utiliser les badgeages pour estimer un risque de départ ? | Avec les horaires, la précision moyenne (AP) en validation passe de 0,364 à 0,425. Le temps entre entrée et sortie inclut les pauses. Quel usage les salariés pourraient-ils raisonnablement attendre de ces données ? | Vérifier les variables effectivement utilisées dans le modèle retenu et les informations visibles dans les restitutions. |
+| Qui aurait besoin de voir un score individuel, et pour quelle action ? | Les RH pourraient déjà tester des actions collectives à partir de résultats agrégés. Quel besoin concret nécessiterait de consulter un score nominatif ? | Pour chaque destinataire envisagé, préciser les informations nécessaires et examiner un exemple de restitution avant partage. |
+| Comment protéger un salarié signalé à tort et accompagner ceux que le modèle manque ? | Sur le test, 66 des 123 alertes concernent des salariés restés en poste. Le modèle manque aussi 84 des 141 départs. Quelles conséquences aurait une alerte auprès du manager ? | Examiner deux situations en équipe, une fausse alerte et une demande d’accompagnement sans alerte. Préciser qui peut intervenir et comment le salarié peut contester une décision. |
+
+[Comparaison des modèles](selection-modele-final.md) · [Résultats du test](evaluation-test-final.md)
+
+### Réponses proposées après l’échange du 6 décembre
+
+Ces formulations s’appuient sur les résultats du projet et sur les arbitrages adoptés par le porteur le 5 décembre. Leur adoption collective reste à confirmer.
+
+| Sujet | Réponse proposée et motif | Contrôle proposé |
+|---|---|---|
+| Utilisation des pointages | Conserver le modèle sans horaires. Les pointages améliorent le classement des départs en validation, mais la durée entre deux passages au badge inclut les pauses. L’utiliser pour évaluer un salarié risquerait de transformer un outil de présence en outil de surveillance. | Vérifier la liste des variables du modèle final et limiter la présentation des pointages à la comparaison expérimentale. |
+| Accès aux scores | Réserver la restitution aux résultats collectifs. Pour tester une meilleure organisation des déplacements ou de l’intégration, les RH et les managers peuvent agir au niveau d’une équipe. Aucune liste nominative de salariés susceptibles de partir ne leur est nécessaire. | Relire chaque export avant partage pour écarter les identifiants, les scores individuels et les groupes assez petits pour reconnaître une personne. |
+| Conséquences des erreurs | Écarter toute sanction ou décision de carrière fondée sur une alerte. Parmi les 123 alertes du test, 66 concernent des salariés restés en poste. Les 84 départs manqués justifient aussi de laisser chaque salarié demander un accompagnement de sa propre initiative. | Prévoir un contact RH confidentiel pour demander de l’aide ou contester une décision. Vérifier qu’une demande peut aboutir quel que soit le score. |
