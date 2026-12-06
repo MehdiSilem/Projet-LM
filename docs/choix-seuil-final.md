@@ -27,3 +27,16 @@ Le script [choisir_seuil_final.py](../scripts/choisir_seuil_final.py) applique l
 ```
 
 Le seuil retenu produit 200 départs détectés et 370 départs manqués, avec 324 fausses alertes. Au seuil 0,5, les 570 départs sont manqués ; l’AP reste identique car elle ne dépend pas du seuil. La tâche 4 peut maintenant figer les choix et ajuster un pipeline neuf sur l’ensemble du développement. Le test reste fermé.
+
+### Sensibilité à la capacité de traitement des alertes
+
+Chaque scénario ci-dessous choisit, parmi les seuils déjà calculés sur les 3 528 prédictions hors pli du développement, celui qui maximise le rappel sans dépasser le plafond indiqué. Les scores identiques produisent des alertes par groupes, ce qui explique que le plafond ne soit pas toujours atteint. Ces résultats illustrent un compromis de capacité ; le seuil final et les résultats du test demeurent ceux de l'évaluation initiale.
+
+| Capacité envisagée | Plafond d’alertes | Seuil | Alertes | Départs détectés | Fausses alertes | Départs manqués | Précision | Rappel |
+|---|---|---|---|---|---|---|---|---|
+| 5 % | 176 | 0,318487 | 167 | 84 | 83 | 486 | 50,3 % | 14,7 % |
+| 10 % | 352 | 0,259411 | 350 | 152 | 198 | 418 | 43,4 % | 26,7 % |
+| 15 % | 529 | 0,217258 | 524 | 200 | 324 | 370 | 38,2 % | 35,1 % |
+| 20 % | 705 | 0,194889 | 690 | 225 | 465 | 345 | 32,6 % | 39,5 % |
+
+À 5 % de capacité, 84 départs sont détectés et 83 fausses alertes sont produites. À 20 %, 225 départs sont détectés, avec 465 fausses alertes. Le choix dépendrait de la capacité RH, des conséquences des erreurs et des garanties d'usage individuel. Ces éléments n'ont pas été fixés pour un déploiement réel. Le scénario à 15 % retrouve le seuil retenu par la règle F1 du projet.

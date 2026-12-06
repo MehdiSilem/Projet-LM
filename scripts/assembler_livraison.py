@@ -42,7 +42,7 @@ def main():
             if re.search(r'/Users/ma[c]/|/private/var/folder[s]/|gh[pousr]_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{30,}|-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----',content):
                 raise ValueError(f'Motif à examiner avant partage : {path.relative_to(bundle)}')
         inventory={p.relative_to(bundle).as_posix():{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(bundle.rglob('*')) if p.is_file()}
-        manifest={'date':'2026-12-05','status':'prepared_with_reservations_not_sent','historical_notebook_outputs_removed':True,'data_included':False,'files':inventory}
+        manifest={'date':'2026-12-06','status':'prepared_with_reservations_not_sent','historical_notebook_outputs_removed':True,'data_included':False,'files':inventory}
         (bundle/'MANIFESTE.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
         count=verify(bundle)
         probe=bundle/'GUIDE_REMISE.md';original=probe.read_bytes();probe.write_bytes(original+b'\nmutation de test\n')
